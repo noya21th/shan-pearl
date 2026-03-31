@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>珊珍珠 · 餐厅榜单</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 导航栏 -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">
+      <span class="pearl-icon">珊</span>
+      珊珍珠
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html" class="active">首页</a>
+      <a href="list.html">榜单</a>
+      <a href="about.html">评选标准</a>
+    </div>
+    <button class="nav-mobile-btn" onclick="toggleMobileMenu()">☰</button>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero">
+  <div class="hero-badge">✨ 2026 年度榜单已发布</div>
+  <h1>珊珍珠餐厅榜单</h1>
+  <p>以独立、严谨、专业的态度，发现中国最值得品鉴的美食餐厅</p>
+  <div class="hero-stats">
+    <div class="hero-stat">
+      <div class="num">12</div>
+      <div class="label">上榜餐厅</div>
+    </div>
+    <div class="hero-stat">
+      <div class="num">6</div>
+      <div class="label">覆盖城市</div>
+    </div>
+    <div class="hero-stat">
+      <div class="num">3</div>
+      <div class="label">珊珠等级</div>
+    </div>
+  </div>
+  <div class="hero-actions">
+    <a class="btn btn-primary" href="list.html">浏览完整榜单 →</a>
+    <a class="btn btn-outline" href="about.html">了解评选标准</a>
+  </div>
+</section>
+
+<!-- 等级介绍 -->
+<section class="section">
+  <div class="section-header">
+    <h2>珊珠等级</h2>
+    <p>三个等级，代表三种极致的美食体验</p>
+  </div>
+  <div class="levels-grid">
+    <div class="level-card level-3" onclick="goList(3)" style="cursor:pointer">
+      <div class="level-icon">
+        <span class="pearl-dot"></span>
+        <span class="pearl-dot"></span>
+        <span class="pearl-dot"></span>
+      </div>
+      <h3>三珊珠</h3>
+      <p>出类拔萃的餐厅，值得专程前往。独一无二的烹饪艺术，带来难以忘怀的味觉体验。</p>
+    </div>
+    <div class="level-card level-2" onclick="goList(2)" style="cursor:pointer">
+      <div class="level-icon">
+        <span class="pearl-dot"></span>
+        <span class="pearl-dot"></span>
+      </div>
+      <h3>二珊珠</h3>
+      <p>杰出的餐厅，值得绕道前往。烹饪技艺精湛，食材与创意完美融合。</p>
+    </div>
+    <div class="level-card level-1" onclick="goList(1)" style="cursor:pointer">
+      <div class="level-icon">
+        <span class="pearl-dot"></span>
+      </div>
+      <h3>一珊珠</h3>
+      <p>优质的餐厅，在同类中出众。稳定的高水准出品，是所在城市的美食标杆。</p>
+    </div>
+  </div>
+</section>
+
+<!-- 三珊珠精选 -->
+<section class="section">
+  <div class="section-header">
+    <h2>三珊珠精选</h2>
+    <p>本年度最高荣誉，出类拔萃的餐厅</p>
+  </div>
+  <div class="restaurant-grid" id="featuredGrid"></div>
+</section>
+
+<!-- 更多推荐 -->
+<section class="section">
+  <div class="section-header">
+    <h2>更多推荐</h2>
+    <p>值得绕道前往的美食目的地</p>
+  </div>
+  <div class="restaurant-grid" id="allGrid"></div>
+  <div style="text-align:center; margin-top:36px;">
+    <a class="btn btn-outline" href="list.html">查看完整榜单 →</a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">珊珍珠 Shan Pearl</div>
+    <p>© 2026 珊珍珠餐厅榜单 · 发现中国精致美食</p>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+<script>initHome();</script>
+</body>
+</html>

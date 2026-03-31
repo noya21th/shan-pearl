@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>完整榜单 - 珊珍珠餐厅榜单</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- 导航栏 -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a class="nav-logo" href="index.html">
+      <span class="pearl-icon">珊</span>
+      珊珍珠
+    </a>
+    <div class="nav-links" id="navLinks">
+      <a href="index.html">首页</a>
+      <a href="list.html" class="active">榜单</a>
+      <a href="about.html">评选标准</a>
+    </div>
+    <button class="nav-mobile-btn" onclick="toggleMobileMenu()">☰</button>
+  </div>
+</nav>
+
+<!-- 榜单页头 -->
+<section class="hero" style="padding-bottom:40px;">
+  <h1>完整榜单</h1>
+  <p>共 <span id="resultCount">12</span> 家上榜餐厅</p>
+</section>
+
+<!-- 筛选与列表 -->
+<section class="section" style="padding-top:0;">
+  <div class="filters">
+    <div class="filter-group" data-type="level">
+      <button class="filter-btn active" data-filter="level" data-value="全部" onclick="setFilter('level','全部',this)">全部等级</button>
+      <button class="filter-btn" data-filter="level" data-value="3" onclick="setFilter('level','3',this)">三珊珠</button>
+      <button class="filter-btn" data-filter="level" data-value="2" onclick="setFilter('level','2',this)">二珊珠</button>
+      <button class="filter-btn" data-filter="level" data-value="1" onclick="setFilter('level','1',this)">一珊珠</button>
+    </div>
+    <div class="filter-divider"></div>
+    <div class="filter-group" data-type="city">
+      <button class="filter-btn active" onclick="setFilter('city','全部',this)">全部城市</button>
+      <button class="filter-btn" onclick="setFilter('city','上海',this)">上海</button>
+      <button class="filter-btn" onclick="setFilter('city','北京',this)">北京</button>
+      <button class="filter-btn" onclick="setFilter('city','广州',this)">广州</button>
+      <button class="filter-btn" onclick="setFilter('city','深圳',this)">深圳</button>
+      <button class="filter-btn" onclick="setFilter('city','杭州',this)">杭州</button>
+      <button class="filter-btn" onclick="setFilter('city','成都',this)">成都</button>
+    </div>
+    <div class="filter-divider"></div>
+    <div class="filter-group" data-type="cuisine">
+      <button class="filter-btn active" onclick="setFilter('cuisine','全部',this)">全部菜系</button>
+      <button class="filter-btn" onclick="setFilter('cuisine','创意中餐',this)">创意中餐</button>
+      <button class="filter-btn" onclick="setFilter('cuisine','日本料理',this)">日本料理</button>
+      <button class="filter-btn" onclick="setFilter('cuisine','粤菜',this)">粤菜</button>
+      <button class="filter-btn" onclick="setFilter('cuisine','法国料理',this)">法国料理</button>
+      <button class="filter-btn" onclick="setFilter('cuisine','川菜',this)">川菜</button>
+      <button class="filter-btn" onclick="setFilter('cuisine','素食',this)">素食</button>
+    </div>
+  </div>
+
+  <div class="restaurant-grid" id="restaurantGrid"></div>
+</section>
+
+<!-- Footer -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">珊珍珠 Shan Pearl</div>
+    <p>© 2026 珊珍珠餐厅榜单 · 发现中国精致美食</p>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+<script>initList();</script>
+</body>
+</html>
